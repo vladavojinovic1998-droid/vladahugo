@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Website Design — Hugo Place of Design</title>
+<meta name="description" content="Website design, branding and photography for brands in Serbia and worldwide. Hugo Place of Design builds fast, modern sites that sell. Request a quote.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.hugoplaceofdesign.com/en/">
+<link rel="alternate" hreflang="sr-Latn" href="https://www.hugoplaceofdesign.com/">
+<link rel="alternate" hreflang="en" href="https://www.hugoplaceofdesign.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.hugoplaceofdesign.com/">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hugo Place of Design">
+<meta property="og:title" content="Website Design — Hugo Place of Design">
+<meta property="og:description" content="Website design, branding and photography for brands in Serbia and worldwide. Fast, modern sites that sell. Request a quote.">
+<meta property="og:image" content="https://www.hugoplaceofdesign.com/og-image.png">
+<meta property="og:url" content="https://www.hugoplaceofdesign.com/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="sr_RS">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Website Design — Hugo Place of Design">
+<meta name="twitter:description" content="Website design, branding and photography for brands in Serbia and worldwide. Fast, modern sites that sell.">
+<meta name="twitter:image" content="https://www.hugoplaceofdesign.com/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap">
+
+<link rel="preload" as="image" href="../images/hero.webp" fetchpriority="high">
+
+<style>
+  :root{
+    --ink:#15231c; --muted:#4f5f55; --cream:#f5f3ec; --white:#fff;
+    --green-deep:#0e2b20; --green-deep2:#103226; --green:#2f6f54; --green-soft:#e9f5ef; --green-bright:#7fe0b0;
+    --purple:#6d28d9; --purple-dark:#5b21b6; --purple-soft:#f0e9fb; --purple-bright:#a78bfa;
+    --line:rgba(21,35,28,.08);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--cream);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .serif{font-family:'Fraunces',Georgia,serif}
+  .wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 48px}
+  a{color:var(--purple);text-decoration:none}
+  a:hover{color:var(--purple-dark)}
+  h1,h2,h3{margin:0}
+  img{display:block;max-width:100%}
+
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin:0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font-size:15px;font-weight:600;border:none;cursor:pointer}
+  .btn-primary{background:var(--purple);color:#fff}
+  .btn-primary:hover{background:var(--purple-dark);color:#fff}
+  .btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+  .btn-ghost:hover{background:rgba(255,255,255,.08);color:#fff}
+  .btn-dark{background:var(--green-deep);color:#fff}
+  .btn-dark:hover{background:var(--ink);color:#fff}
+
+  .nav{position:sticky;top:0;z-index:20;background:rgba(245,243,236,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav .inner{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .brand{display:flex;align-items:baseline;gap:10px;color:var(--ink)}
+  .brand .mark{font-size:26px;font-weight:600;letter-spacing:-.01em}
+  .brand .tag{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+  .nav-links{display:flex;align-items:center;gap:34px}
+  .nav-links a{color:var(--ink);font-size:15px;font-weight:500}
+  .lang{font-size:13px;font-weight:600;border:1.5px solid var(--line);border-radius:999px;padding:7px 13px;color:var(--ink)}
+  .lang:hover{border-color:var(--purple);color:var(--purple)}
+
+  .menu{display:none;position:relative}
+  .menu>summary{list-style:none;cursor:pointer;width:46px;height:46px;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--line);border-radius:12px;background:#fff}
+  .menu>summary::-webkit-details-marker{display:none}
+  .menu[open]>summary{border-color:var(--purple)}
+  .menu .panel{display:flex;flex-direction:column;gap:2px;position:absolute;right:0;top:56px;background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:12px;min-width:220px;box-shadow:0 16px 40px rgba(0,0,0,.14);z-index:50}
+  .menu .panel a{padding:12px 14px;border-radius:10px;color:var(--ink);font-size:16px;font-weight:500}
+  .menu .panel a:hover{background:var(--green-soft)}
+  .menu .panel .btn{margin-top:8px}
+  .menu .panel .row{display:flex;gap:8px}
+  .menu .panel .row a{flex:1;text-align:center;border:1.5px solid var(--line);border-radius:10px}
+  @keyframes menuDrop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+  .menu[open] .panel{animation:menuDrop .18s ease}
+  .menu>summary svg{transition:transform .2s ease}
+  .menu[open]>summary svg{transform:rotate(90deg)}
+
+  section{scroll-margin-top:84px}
+  .dark{background:var(--green-deep);color:#fff}
+  .pad{padding:100px 0}
+  .h2{font-size:44px;line-height:1.1;font-weight:600;letter-spacing:-.02em}
+
+  .tile{position:relative;border-radius:18px;overflow:hidden}
+  .tile img{width:100%;height:100%;object-fit:cover;background:var(--green)}
+  .tile .capi{position:absolute;left:16px;top:16px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--ink)}
+  .tile figcaption{position:absolute;left:20px;bottom:18px;right:20px;color:#fff;font-family:'Fraunces',serif;font-size:22px;font-weight:600}
+  .tile a{display:block;width:100%;height:100%;color:inherit}
+  .tile a img{transition:transform .35s ease}
+  .tile a:hover img{transform:scale(1.04)}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px}
+  .ico{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+  .price{font-size:34px;font-weight:600}
+
+  .faq details{border-bottom:1px solid var(--line);padding:22px 0}
+  .faq summary{font-family:'Fraunces',serif;font-size:21px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--purple);font-family:'Inter',sans-serif}
+  .faq details[open] summary::after{content:"–"}
+  .faq p{color:var(--muted);margin:14px 0 0;max-width:72ch}
+
+  @media (max-width:860px){
+    .wrap{padding:0 24px}
+    .nav-links{display:none}
+    .menu{display:block}
+    .grid-3{grid-template-columns:minmax(0,1fr)}
+    .grid-2{grid-template-columns:minmax(0,1fr);gap:40px}
+    .hero-h1{font-size:46px !important}
+    .h2{font-size:34px}
+    .pad{padding:72px 0}
+    .stat-row{flex-direction:column !important;gap:28px !important}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap inner">
+    <a class="brand" href="#top" aria-label="Hugo Place of Design, home">
+      <span class="serif mark">Hugo</span>
+      <span class="tag">Place of Design</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#usluge">Services</a>
+      <a href="#radovi">Work</a>
+      <a href="#cene">Pricing</a>
+      <a href="../index.html" class="lang" hreflang="sr-Latn" aria-label="Prebaci na srpski">SR</a>
+      <a href="#kontakt" class="btn btn-dark" style="min-height:44px;padding:0 22px">Book a call</a>
+    </nav>
+    <details class="menu">
+      <summary aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#15231c" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </summary>
+      <div class="panel">
+        <a href="#usluge">Services</a>
+        <a href="#radovi">Work</a>
+        <a href="#cene">Pricing</a>
+        <div class="row">
+          <a href="../index.html" hreflang="sr-Latn">SR</a>
+          <a href="#" aria-current="true" style="border-color:var(--purple);color:var(--purple)">EN</a>
+        </div>
+        <a href="#kontakt" class="btn btn-dark">Book a call</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="top" class="dark">
+  <div class="wrap" style="padding:84px 48px 92px">
+    <div class="grid-2" style="gap:56px">
+      <div>
+        <p class="eyebrow" style="color:var(--green-bright)">Design &amp; photography studio</p>
+        <h1 class="serif hero-h1" style="font-size:64px;line-height:1.03;font-weight:600;letter-spacing:-.02em;margin:20px 0 0">
+          Website design, branding and photography for your brand
+        </h1>
+        <p style="font-size:19px;line-height:1.6;color:rgba(255,255,255,.82);margin:24px 0 0;max-width:52ch">
+          Hugo Place of Design builds fast, modern websites and a complete visual identity —
+          so your brand looks just as good on screen, in print and in person.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:36px">
+          <a href="#kontakt" class="btn btn-primary">Request a quote</a>
+          <a href="#radovi" class="btn btn-ghost">See our work</a>
+        </div>
+      </div>
+      <figure class="tile" style="margin:0;aspect-ratio:1/1">
+        <img src="../images/hero.webp" width="1077" height="1077" fetchpriority="high"
+             alt="Vladimir Vojinović, founder of the Hugo Place of Design studio">
+        <span class="capi">Founder</span>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- LOGO STRIP -->
+<section style="background:var(--green-deep2);color:rgba(255,255,255,.7);border-top:1px solid rgba(255,255,255,.08)">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding:24px 48px">
+    <span style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600">Trusted by</span>
+    <span class="serif" style="font-size:20px;color:rgba(255,255,255,.9)">[Client logo]</span>
+    <span class="serif" style="font-size:20px;color:rgba(255,255,255,.9)">[Client logo]</span>
+    <span class="serif" style="font-size:20px;color:rgba(255,255,255,.9)">[Client logo]</span>
+    <span class="serif" style="font-size:20px;color:rgba(255,255,255,.9)">[Client logo]</span>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="usluge" class="pad">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--purple)">Services</p>
+    <h2 class="serif h2" style="margin:16px 0 0;max-width:20ch">One studio for your entire visual presence</h2>
+    <div class="grid-3" style="margin-top:52px">
+      <article class="card">
+        <div class="ico" style="background:var(--purple-soft)">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="1.8" role="img" aria-label="Websites">
+            <rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/>
+          </svg>
+        </div>
+        <h3 class="serif" style="font-size:24px;font-weight:600;margin:0 0 10px">Website design</h3>
+        <p style="font-size:15.5px;line-height:1.65;color:var(--muted);margin:0">
+          Fast, responsive, search-optimized websites — from one-page presentations to
+          online stores, built to grow with your brand.
+        </p>
+      </article>
+      <article class="card">
+        <div class="ico" style="background:var(--green-soft)">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2f6f54" stroke-width="1.8" role="img" aria-label="Branding">
+            <path d="M3 8l9-5 9 5-9 5-9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 16l9 5 9-5"/>
+          </svg>
+        </div>
+        <h3 class="serif" style="font-size:24px;font-weight:600;margin:0 0 10px">Branding &amp; identity</h3>
+        <p style="font-size:15.5px;line-height:1.65;color:var(--muted);margin:0">
+          Logo, color palette, typography and a brand guide that keep your identity
+          consistent across every channel.
+        </p>
+      </article>
+      <article class="card">
+        <div class="ico" style="background:var(--purple-soft)">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="1.8" role="img" aria-label="Photography">
+            <path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.4"/>
+          </svg>
+        </div>
+        <h3 class="serif" style="font-size:24px;font-weight:600;margin:0 0 10px">Photography &amp; art direction</h3>
+        <p style="font-size:15.5px;line-height:1.65;color:var(--muted);margin:0">
+          Product, portrait and lifestyle photography with clear art direction — shots
+          ready for your site, campaigns and social media.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="radovi" class="pad" style="padding-top:0">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px">
+      <div>
+        <p class="eyebrow" style="color:var(--purple)">Selected work</p>
+        <h2 class="serif h2" style="margin:16px 0 0">Portfolio</h2>
+      </div>
+      <a href="#kontakt" style="font-size:15px;font-weight:600">Request the full portfolio →</a>
+    </div>
+    <div class="grid-2" style="margin-top:44px;gap:20px;align-items:stretch">
+      <figure class="tile" style="margin:0;aspect-ratio:4/3">
+        <a href="https://claude.ai/artifact/Pqd4GiMeHTZCdeF4pUfx8J" target="_blank" rel="noopener" title="Open project: Glamping cabin">
+          <img src="../images/rad-01.webp" width="800" height="600" loading="lazy" alt="Website for a glamping cabin — a project by Hugo Place of Design">
+          <span class="capi">Website</span><figcaption>Glamping cabin ↗</figcaption>
+        </a>
+      </figure>
+      <figure class="tile" style="margin:0;aspect-ratio:4/3">
+        <a href="https://claude.ai/artifact/QV9PvscHRimXwbHYMa9VBj" target="_blank" rel="noopener" title="Open project: Photography">
+          <img src="../images/glamping.webp" width="631" height="316" loading="lazy" alt="Landscape nature photography by Hugo Place of Design">
+          <span class="capi">Photography</span><figcaption>Nature ↗</figcaption>
+        </a>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="cene" class="pad">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--purple)">Pricing</p>
+    <h2 class="serif h2" style="margin:16px 0 0">Website packages</h2>
+    <p style="font-size:16px;color:var(--muted);margin:14px 0 0;max-width:60ch">We tailor every package to your brand. For an exact price, get in touch — we reply within 24h.</p>
+    <div class="grid-3" style="margin-top:48px">
+      <article class="card">
+        <h3 class="serif" style="font-size:22px;font-weight:600;margin:0">Business card</h3>
+        <p style="color:var(--muted);font-size:14.5px;margin:8px 0 18px">A one-page site for brands that want a fast launch.</p>
+        <div class="price serif" style="color:var(--green)">On request</div>
+        <ul style="list-style:none;padding:0;margin:22px 0 0;font-size:15px;color:var(--muted);line-height:2.1">
+          <li>One page</li><li>Custom design</li><li>Basic SEO</li><li>Contact form</li>
+        </ul>
+      </article>
+      <article class="card" style="border:2px solid var(--purple)">
+        <h3 class="serif" style="font-size:22px;font-weight:600;margin:0">Brand site <span style="font-size:12px;color:var(--purple);font-family:'Inter';font-weight:600">· most popular</span></h3>
+        <p style="color:var(--muted);font-size:14.5px;margin:8px 0 18px">A multi-page site with a complete identity.</p>
+        <div class="price serif" style="color:var(--purple)">On request</div>
+        <ul style="list-style:none;padding:0;margin:22px 0 0;font-size:15px;color:var(--muted);line-height:2.1">
+          <li>Up to 6 pages</li><li>Branding &amp; logo</li><li>SEO optimization</li><li>Photography (1 day)</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3 class="serif" style="font-size:22px;font-weight:600;margin:0">Online store</h3>
+        <p style="color:var(--muted);font-size:14.5px;margin:8px 0 18px">An online store ready to sell.</p>
+        <div class="price serif" style="color:var(--green)">On request</div>
+        <ul style="list-style:none;padding:0;margin:22px 0 0;font-size:15px;color:var(--muted);line-height:2.1">
+          <li>Web store</li><li>Payments &amp; delivery</li><li>Advanced SEO</li><li>Training</li>
+        </ul>
+      </article>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:40px">
+      <a href="mailto:vlada.vojinovic1998@gmail.com" class="btn btn-primary">Send an enquiry by email</a>
+      <a href="https://wa.me/381601416338" class="btn btn-dark" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/hugoplaceofdesign" class="btn btn-dark" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="pad">
+  <div class="wrap faq">
+    <p class="eyebrow" style="color:var(--purple)">FAQ</p>
+    <h2 class="serif h2" style="margin:16px 0 28px">Answers before we start</h2>
+    <details open>
+      <summary>How long does it take to build a website?</summary>
+      <p>An average site is ready in 3 to 6 weeks, depending on scope and the number of pages.</p>
+    </details>
+    <details>
+      <summary>Do you also handle copy and photography?</summary>
+      <p>Yes. Under one roof we do design, copy, branding and photography, so everything feels like one whole.</p>
+    </details>
+    <details>
+      <summary>Can I edit the content myself later?</summary>
+      <p>Yes, we hand over the site with a simple editing system and a short training session for your team.</p>
+    </details>
+    <details>
+      <summary>Do you work with clients outside Serbia?</summary>
+      <p>We work with clients in Serbia, the Balkans and worldwide — the whole process can run online.</p>
+    </details>
+    <details>
+      <summary>What do I need to get started?</summary>
+      <p>A short description of your brand and goals is enough. We cover everything else together on a first call.</p>
+    </details>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="kontakt" class="dark">
+  <div class="wrap" style="padding:96px 48px;text-align:center">
+    <p class="eyebrow" style="color:var(--purple-bright)">Let's work together</p>
+    <h2 class="serif" style="font-size:50px;line-height:1.08;font-weight:600;letter-spacing:-.02em;margin:18px auto 0;max-width:18ch">
+      Ready for a brand people remember?
+    </h2>
+    <p style="font-size:18px;line-height:1.6;color:rgba(255,255,255,.8);max-width:48ch;margin:22px auto 0">
+      Send a few lines about your project — we reply within 24h with ideas and a quote.
+    </p>
+    <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:36px">
+      <a href="mailto:vlada.vojinovic1998@gmail.com" class="btn btn-primary">vlada.vojinovic1998@gmail.com</a>
+      <a href="https://wa.me/381601416338" class="btn btn-ghost" rel="noopener">WhatsApp: +381 60 1416338</a>
+      <a href="https://www.instagram.com/hugoplaceofdesign" class="btn btn-ghost" rel="noopener">@hugoplaceofdesign</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:var(--green-deep2);color:rgba(255,255,255,.72)">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding:36px 48px">
+    <a class="brand" href="#top" style="color:#fff">
+      <span class="serif mark" style="color:#fff">Hugo</span>
+      <span class="tag" style="color:var(--green-bright)">Place of Design</span>
+    </a>
+    <nav style="display:flex;flex-wrap:wrap;gap:24px;font-size:14px" aria-label="Social media">
+      <a href="https://www.instagram.com/hugoplaceofdesign" style="color:rgba(255,255,255,.8)" rel="noopener">Instagram</a>
+      <a href="https://wa.me/381601416338" style="color:rgba(255,255,255,.8)" rel="noopener">WhatsApp</a>
+      <a href="mailto:vlada.vojinovic1998@gmail.com" style="color:rgba(255,255,255,.8)">Email</a>
+    </nav>
+    <span style="font-size:13px;color:rgba(255,255,255,.5)">© 2026 Hugo Place of Design</span>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.hugoplaceofdesign.com/#business",
+      "name": "Hugo Place of Design",
+      "description": "Studio for website design, branding and photography. We build fast, modern websites and a complete visual identity for brands in Serbia and worldwide.",
+      "url": "https://www.hugoplaceofdesign.com/en/",
+      "logo": "https://www.hugoplaceofdesign.com/logo.svg",
+      "image": "https://www.hugoplaceofdesign.com/og-image.png",
+      "email": "vlada.vojinovic1998@gmail.com",
+      "telephone": "+381601416338",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+381601416338",
+        "email": "vlada.vojinovic1998@gmail.com",
+        "contactType": "sales",
+        "availableLanguage": ["Serbian", "English"]
+      },
+      "areaServed": ["Serbia", "Balkans", "Worldwide"],
+      "founder": { "@id": "https://www.hugoplaceofdesign.com/#vladimir" },
+      "sameAs": ["https://www.instagram.com/hugoplaceofdesign"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website design" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Branding and visual identity" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Photography and art direction" } }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.hugoplaceofdesign.com/#vladimir",
+      "name": "Vladimir Vojinović",
+      "jobTitle": "Founder and creative director",
+      "worksFor": { "@id": "https://www.hugoplaceofdesign.com/#business" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How long does it take to build a website?", "acceptedAnswer": { "@type": "Answer", "text": "An average site is ready in 3 to 6 weeks, depending on scope and the number of pages." } },
+        { "@type": "Question", "name": "Do you also handle copy and photography?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Under one roof we do design, copy, branding and photography, so everything feels like one whole." } },
+        { "@type": "Question", "name": "Can I edit the content myself later?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, we hand over the site with a simple editing system and a short training session for your team." } },
+        { "@type": "Question", "name": "Do you work with clients outside Serbia?", "acceptedAnswer": { "@type": "Answer", "text": "We work with clients in Serbia, the Balkans and worldwide — the whole process can run online." } },
+        { "@type": "Question", "name": "What do I need to get started?", "acceptedAnswer": { "@type": "Answer", "text": "A short description of your brand and goals is enough. We cover everything else together on a first call." } }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+  // Close menu on item click or outside click (progressive enhancement)
+  document.querySelectorAll('.menu .panel a').forEach(function(a){
+    a.addEventListener('click', function(){ var m = a.closest('details.menu'); if (m) m.open = false; });
+  });
+  document.addEventListener('click', function(e){
+    document.querySelectorAll('details.menu[open]').forEach(function(m){
+      if (!m.contains(e.target)) m.open = false;
+    });
+  });
+</script>
+</body>
+</html>
